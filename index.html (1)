@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CULA Law Assessment: Wills & Estates Act (Cap 60)</title>
+    <style>
+        :root { --primary: #2c3e50; --secondary: #2980b9; --bg: #f4f7f6; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: var(--bg); color: #333; line-height: 1.6; padding: 20px; }
+        .container { max-width: 850px; margin: auto; background: white; padding: 40px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        .header { text-align: center; border-bottom: 3px solid var(--primary); margin-bottom: 30px; padding-bottom: 10px; }
+        h1 { color: var(--primary); margin-bottom: 5px; }
+        h2 { color: var(--secondary); font-size: 1.2em; margin-top: 0; }
+        .section-title { background: var(--primary); color: white; padding: 10px; border-radius: 4px; margin: 25px 0 15px 0; }
+        .question-block { margin-bottom: 25px; padding: 15px; border-left: 5px solid var(--secondary); background: #f9f9f9; }
+        .question-text { font-weight: 600; display: block; margin-bottom: 12px; }
+        .option { display: block; margin-bottom: 8px; cursor: pointer; padding: 5px; border-radius: 4px; }
+        .option:hover { background: #eef2f3; }
+        input[type="radio"] { margin-right: 10px; }
+        .input-field { width: 100%; padding: 12px; margin: 10px 0 20px 0; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        .submit-btn { background: var(--secondary); color: white; border: none; padding: 18px; border-radius: 6px; cursor: pointer; font-size: 18px; font-weight: bold; width: 100%; transition: 0.3s; }
+        .submit-btn:hover { background: #1f6391; transform: translateY(-2px); }
+        .footer { text-align: center; margin-top: 30px; font-size: 0.9em; color: #777; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>Copperbelt University Law Association (CULA)</h1>
+        <h2>Wills and Administration of Testate Estates Act Assessment</h2>
+    </div>
+
+    <form id="quizForm" action="https://formspree.io/f/xeeeeynv" method="POST">
+        
+        <div class="question-block" style="border-left-color: #e67e22;">
+            <label class="question-text">Student Full Name:</label>
+            <input type="text" name="Student_Name" class="input-field" placeholder="Enter your full name" required>
+            
+            <label class="question-text">Email Address / ID:</label>
+            <input type="email" name="_replyto" class="input-field" placeholder="Enter your email" required>
+        </div>
+
+        <div class="section-title">Part A: Scenario Applications</div>
+
+        <div class="question-block">
+            <span class="question-text">1. John is 17 years old and has just inherited K500,000. He writes a will leaving it to a friend. Is this will valid?</span>
+            <label class="option"><input type="radio" name="Q1_Capacity" value="Yes" required> Yes, because he is of sound mind.</label>
+            <label class="option"><input type="radio" name="Q1_Capacity" value="No"> No, because he is a minor under Section 4.</label>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">2. A testator attempts to dispose of land held under customary law which cannot be disposed of by will. Does this Act apply?</span>
+            <label class="option"><input type="radio" name="Q2_Customary" value="Yes" required> Yes, the Act overrides all customary law.</label>
+            <label class="option"><input type="radio" name="Q2_Customary" value="No"> No, Section 2(a) explicitly excludes such land.</label>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">3. Mwape signs his name at the very top of his will. Does this meet the legal requirement?</span>
+            <label class="option"><input type="radio" name="Q3_Execution" value="Valid" required> Valid, location does not matter.</label>
+            <label class="option"><input type="radio" name="Q3_Execution" value="Invalid"> Invalid, Section 6(1) requires it at the foot or end.</label>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">4. A paralyzed testator directs her daughter to sign the will for her while she watches in the presence of two witnesses. Is this valid?</span>
+            <label class="option"><input type="radio" name="Q4_Direction" value="Valid" required> Valid under Section 6(1)(a).</label>
+            <label class="option"><input type="radio" name="Q4_Direction" value="Invalid"> Invalid, the testator must sign personally.</label>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">5. A testator signs in front of Witness A. Witness B enters later and the testator acknowledges the signature. Is this valid?</span>
+            <label class="option"><input type="radio" name="Q5_Witnesses" value="Valid" required> Valid, as long as both see the signature.</label>
+            <label class="option"><input type="radio" name="Q5_Witnesses" value="Invalid"> Invalid, they must be "present at the same time" per Section 6(1)(b).</label>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">6. Mutale is illiterate. A friend who did NOT participate in drafting the will explains it to him. Is this valid?</span>
+            <label class="option"><input type="radio" name="Q6_Illiterate" value="Valid" required> Valid under Section 6(3).</label>
+            <label class="option"><input type="radio" name="Q6_Illiterate" value="Invalid"> Invalid, only a lawyer can explain it.</label>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">7. A will is accidentally destroyed by fire. Is it legally revoked?</span>
+            <label class="option"><input type="radio" name="Q7_Destruction" value="Yes" required> Yes, physical destruction revokes it.</label>
+            <label class="option"><input type="radio" name="Q7_Destruction" value="No"> No, accidental destruction is not revocation under Section 13(5).</label>
+        </div>
+
+        <div class="section-title">Part B: True or False</div>
+
+        <div class="question-block">
+            <span class="question-text">8. A 'signature' under this Act includes a thumbprint.</span>
+            <label class="option"><input type="radio" name="Q8_TF" value="True" required> True (Section 3)</label>
+            <label class="option"><input type="radio" name="Q8_TF" value="False"> False</label>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">9. A blind person is legally competent to be a witness to a will.</span>
+            <label class="option"><input type="radio" name="Q9_TF" value="True" required> True</label>
+            <label class="option"><input type="radio" name="Q9_TF" value="False"> False (Section 6(2))</label>
+        </div>
+
+        <div class="question-block">
+            <span class="question-text">10. A written declaration of intent to revoke a will must be executed like a will.</span>
+            <label class="option"><input type="radio" name="Q10_TF" value="True" required> True (Section 13(1)(b))</label>
+            <label class="option"><input type="radio" name="Q10_TF" value="False"> False</label>
+        </div>
+
+        <button type="submit" class="submit-btn">Submit Assessment</button>
+    </form>
+    
+    <div class="footer">
+        © 2026 CULA Judiciary | Copperbelt University Law Studies
+    </div>
+</div>
+
+</body>
+</html>
